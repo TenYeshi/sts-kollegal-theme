@@ -16,7 +16,7 @@ get_header();
 	<?php if ( is_home() && ! is_front_page() ) : ?>
 		<div class="sts-page-header">
 			<div class="sts-container">
-				<h1 class="sts-page-title"><?php single_post_title(); ?></h1>
+				<h1 class="sts-page-title"><?php echo esc_html( single_post_title( '', false ) ); ?></h1>
 			</div>
 		</div>
 	<?php endif; ?>

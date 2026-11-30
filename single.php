@@ -33,7 +33,7 @@ get_header();
 						<?php endif; ?>
 					</div>
 
-					<h1 class="entry-title sts-post-title"><?php the_title(); ?></h1>
+					<h1 class="entry-title sts-post-title"><?php echo esc_html( get_the_title() ); ?></h1>
 				</header>
 
 				<?php if ( has_post_thumbnail() && ! has_block( 'core/post-featured-image' ) ) : ?>

@@ -16,8 +16,11 @@ get_header();
 	<div class="sts-archive-header">
 		<div class="sts-container">
 			<?php
-			the_archive_title( '<h1 class="sts-archive-title">', '</h1>' );
-			the_archive_description( '<div class="sts-archive-description">', '</div>' );
+			printf( '<h1 class="sts-archive-title">%s</h1>', wp_kses_post( get_the_archive_title() ) );
+			$archive_description = get_the_archive_description();
+			if ( $archive_description ) {
+				echo '<div class="sts-archive-description">' . wp_kses_post( $archive_description ) . '</div>';
+			}
 			?>
 		</div>
 	</div>

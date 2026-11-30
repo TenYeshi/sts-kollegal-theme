@@ -18,7 +18,7 @@ get_header();
 			<h1 class="sts-archive-title">
 				<?php
 				/* translators: %s: Search query */
-				printf( esc_html__( 'Search Results for: %s', 'sts-kollegal' ), '<span>' . get_search_query() . '</span>' );
+				printf( esc_html__( 'Search Results for: %s', 'sts-kollegal' ), '<span>' . esc_html( get_search_query( false ) ) . '</span>' );
 				?>
 			</h1>
 		</div>

@@ -29,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				sprintf(
 					/* translators: %s: Name of current post */
 					esc_html__( 'Edit %s', 'sts-kollegal' ),
-					the_title( '<span class="screen-reader-text">"', '"</span>', false )
+					'<span class="screen-reader-text">"' . esc_html( get_the_title() ) . '"</span>'
 				),
 				'<span class="edit-link"><i class="bi bi-pencil" aria-hidden="true"></i> ',
 				'</span>'

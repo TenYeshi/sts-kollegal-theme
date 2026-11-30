@@ -33,7 +33,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</div>
 
 		<h2 class="sts-card-title">
-			<a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+			<a href="<?php the_permalink(); ?>"><?php echo esc_html( get_the_title() ); ?></a>
 		</h2>
 
 		<div class="sts-card-excerpt">

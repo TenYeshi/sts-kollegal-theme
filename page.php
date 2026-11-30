@@ -37,7 +37,7 @@ get_header();
 			?>
 			<div class="sts-page-header">
 				<div class="sts-container">
-					<h1 class="sts-page-title"><?php the_title(); ?></h1>
+					<h1 class="sts-page-title"><?php echo esc_html( get_the_title() ); ?></h1>
 				</div>
 			</div>
 
