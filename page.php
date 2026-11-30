@@ -16,7 +16,7 @@ get_header();
 	<?php
 	while ( have_posts() ) :
 		the_post();
-		$is_elementor = sts_is_elementor_page( get_the_ID() );
+		$is_elementor = sts_kollegal_is_elementor_page( get_the_ID() );
 
 		if ( $is_elementor ) :
 			?>

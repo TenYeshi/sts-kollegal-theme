@@ -21,7 +21,7 @@ get_header();
 			<article id="post-<?php the_ID(); ?>" <?php post_class( 'sts-single-post' ); ?>>
 				<header class="entry-header sts-post-header">
 					<div class="sts-post-meta">
-						<?php sts_posted_on(); ?>
+						<?php sts_kollegal_posted_on(); ?>
 						<?php
 						$categories = get_the_category();
 						if ( ! empty( $categories ) ) :
@@ -54,7 +54,7 @@ get_header();
 				</div>
 
 				<footer class="entry-footer sts-post-footer">
-					<?php sts_entry_footer(); ?>
+					<?php sts_kollegal_entry_footer(); ?>
 				</footer>
 
 				<?php

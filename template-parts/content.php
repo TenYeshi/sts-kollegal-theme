@@ -29,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 	<div class="sts-card-body">
 		<div class="sts-card-meta">
-			<?php sts_posted_on(); ?>
+			<?php sts_kollegal_posted_on(); ?>
 		</div>
 
 		<h2 class="sts-card-title">

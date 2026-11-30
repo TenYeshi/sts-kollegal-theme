@@ -47,7 +47,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<div class="sts-footer-bottom">
 		<div class="sts-container sts-footer-bottom-inner">
 			<div class="sts-copyright">
-				<p><?php echo esc_html( sts_get_copyright() ); ?></p>
+				<p><?php echo esc_html( sts_kollegal_get_copyright() ); ?></p>
 			</div>
 
 			<div class="sts-footer-nav">

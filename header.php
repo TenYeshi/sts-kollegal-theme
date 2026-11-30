@@ -36,21 +36,21 @@ if ( function_exists( 'wp_body_open' ) ) {
 	<div class="sts-topbar">
 		<div class="sts-container sts-topbar-inner">
 			<div class="sts-topbar-contact">
-				<?php if ( $phone = sts_get_phone() ) : ?>
-					<a href="tel:<?php echo esc_attr( sts_get_phone_tel() ); ?>" class="sts-topbar-item" aria-label="<?php esc_attr_e( 'Call school', 'sts-kollegal' ); ?>">
+				<?php if ( $phone = sts_kollegal_get_phone() ) : ?>
+					<a href="<?php echo esc_url( 'tel:' . sts_kollegal_get_phone_tel() ); ?>" class="sts-topbar-item" aria-label="<?php esc_attr_e( 'Call school', 'sts-kollegal' ); ?>">
 						<i class="bi bi-telephone-fill" aria-hidden="true"></i>
 						<span><?php echo esc_html( $phone ); ?></span>
 					</a>
 				<?php endif; ?>
 
-				<?php if ( $email = sts_get_email() ) : ?>
-					<a href="mailto:<?php echo esc_attr( $email ); ?>" class="sts-topbar-item" aria-label="<?php esc_attr_e( 'Email school', 'sts-kollegal' ); ?>">
+				<?php if ( $email = sts_kollegal_get_email() ) : ?>
+					<a href="<?php echo esc_url( 'mailto:' . $email ); ?>" class="sts-topbar-item" aria-label="<?php esc_attr_e( 'Email school', 'sts-kollegal' ); ?>">
 						<i class="bi bi-envelope-fill" aria-hidden="true"></i>
 						<span><?php echo esc_html( $email ); ?></span>
 					</a>
 				<?php endif; ?>
 
-				<?php if ( $hours = sts_get_hours() ) : ?>
+				<?php if ( $hours = sts_kollegal_get_hours() ) : ?>
 					<span class="sts-topbar-item sts-topbar-hours">
 						<i class="bi bi-clock-fill" aria-hidden="true"></i>
 						<span><?php echo esc_html( $hours ); ?></span>
@@ -59,7 +59,7 @@ if ( function_exists( 'wp_body_open' ) ) {
 			</div>
 
 			<div class="sts-topbar-social">
-				<?php if ( $fb = sts_get_facebook() ) : ?>
+				<?php if ( $fb = sts_kollegal_get_facebook() ) : ?>
 					<a href="<?php echo esc_url( $fb ); ?>" target="_blank" rel="noopener noreferrer" class="sts-social-link fb-link" aria-label="<?php esc_attr_e( 'STS Kollegal Facebook Page', 'sts-kollegal' ); ?>">
 						<i class="bi bi-facebook" aria-hidden="true"></i>
 					</a>
