@@ -10,13 +10,23 @@ Standalone institutional WordPress theme for **Sambhota Tibetan School, Dhondenl
 ## Repository Structure
 
 ```text
-├── sts-kollegal/                               # Standalone WordPress Theme directory
-│   ├── style.css                               # Theme declaration & metadata
-│   ├── functions.php                           # Core theme setup and module loader
-│   ├── assets/                                 # Modular CSS, JS, and theme assets
-│   ├── inc/                                    # Modular PHP classes, widgets, and setup
-│   ├── template-parts/                         # Header, footer, and component templates
-│   └── templates/                              # Page and custom templates
-├── STS-Kollegal-Standalone-Theme-Agent-Brief.md# Technical specification & architecture brief
-└── .gitignore                                  # Git ignore rules
+sts-kollegal/                                   # Standalone WordPress Theme directory
+├── assets/                                     # CSS, JavaScript, images, and other theme assets
+├── inc/                                        # Theme setup, helpers, and modules
+├── template-parts/                             # Reusable template components
+├── 404.php                                     # Root WordPress template files
+├── archive.php
+├── footer.php
+├── functions.php
+├── header.php
+├── index.php
+├── page.php
+├── search.php
+├── single.php
+├── style.css                                   # Theme declaration and metadata
+├── theme.json                                  # Theme configuration
+├── .gitignore
+├── README.md
+├── screenshot.png
+└── STS-Kollegal-Standalone-Theme-Agent-Brief.md # Technical specification and architecture brief
 ```
